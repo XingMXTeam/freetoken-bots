@@ -1,12 +1,12 @@
 {
   "provider": "cloudflare",
-  "checked_at": "2026-11-28T08:17:23+0000",
+  "checked_at": "2026-11-29T07:50:07+0000",
   "method": "one tiny chat request per model, top 2 of roster",
   "results": [
     {
       "model": "@cf/openai/gpt-oss-120b",
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.3
     },
     {
       "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
