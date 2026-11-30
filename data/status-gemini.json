@@ -1,27 +1,27 @@
 {
   "provider": "gemini",
-  "checked_at": "2026-11-29T07:50:07+0000",
+  "checked_at": "2026-11-30T08:51:19+0000",
   "method": "newest mainstream models first, until 2 answer (max 4 probed, all attempts recorded)",
   "results": [
     {
       "model": "gemini-3.8-flash",
-      "status": "error: The read operation timed out",
-      "secs": 120.1
+      "status": "http-503",
+      "secs": 2.5
     },
     {
       "model": "gemini-3.7-flash",
       "status": "http-503",
-      "secs": 3.8
+      "secs": 83.7
     },
     {
       "model": "gemini-3.6-flash",
-      "status": "http-503",
-      "secs": 26.7
+      "status": "ok",
+      "secs": 14.1
     },
     {
       "model": "gemini-3.5-flash",
-      "status": "http-503",
-      "secs": 4.1
+      "status": "ok",
+      "secs": 9.6
     }
   ]
 }
