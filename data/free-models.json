@@ -1,17 +1,10 @@
 {
-  "refreshed_at": "2026-12-01T16:27:45+0000",
+  "refreshed_at": "2026-12-02T21:53:38+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 469,
-  "count": 11,
+  "catalog_size": 466,
+  "count": 10,
   "fallback": "openrouter/free",
   "models": [
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
-      "reasoning": true,
-      "score": 20
-    },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",

@@ -1,6 +1,6 @@
 {
   "provider": "cloudflare",
-  "checked_at": "2026-12-01T16:28:49+0000",
+  "checked_at": "2026-12-02T21:53:45+0000",
   "method": "one tiny chat request per model, top 2 of roster",
   "results": [
     {

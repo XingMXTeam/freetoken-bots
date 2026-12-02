@@ -1,40 +1,41 @@
 {
-  "checked_at": "2026-12-01T16:27:45+0000",
+  "checked_at": "2026-12-02T21:53:38+0000",
   "method": "one chat completion per model, max_tokens=16, top 5 + router",
   "results": [
     {
-      "model": "particle-ai/particle-1:free",
-      "status": "rate-limited",
-      "secs": 0.3
-    },
-    {
       "model": "baidu/ernie-5.5-flash-preview:free",
-      "status": "rate-limited",
-      "secs": 0.3
+      "status": "ok",
+      "secs": 1.0,
+      "answered_by": "baidu/ernie-5.5-flash-preview:free"
     },
     {
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "error",
-      "detail": "The read operation timed out",
-      "secs": 60.1
+      "status": "ok",
+      "secs": 1.4,
+      "answered_by": "nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     {
       "model": "nvidia/nemotron-3.5-lightning:free",
       "status": "ok",
-      "secs": 0.5,
+      "secs": 2.0,
       "answered_by": "nvidia/nemotron-3.5-lightning:free"
     },
     {
       "model": "nvidia/nemotron-3.5-super-vl:free",
       "status": "ok",
-      "secs": 0.6,
+      "secs": 0.4,
       "answered_by": "nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "model": "scaledown/toolcall:free",
+      "status": "http-400",
+      "secs": 0.1
     },
     {
       "model": "openrouter/free",
       "status": "ok",
       "secs": 0.3,
-      "answered_by": "nvidia/nemotron-3.5-super-vl:free"
+      "answered_by": "liquid/lfm-3-1.7b:free"
     }
   ]
 }
