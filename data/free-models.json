@@ -1,10 +1,17 @@
 {
-  "refreshed_at": "2026-12-02T21:53:38+0000",
+  "refreshed_at": "2026-12-04T01:20:44+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 466,
-  "count": 10,
+  "catalog_size": 468,
+  "count": 12,
   "fallback": "openrouter/free",
   "models": [
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "reasoning": true,
+      "score": 20
+    },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -62,8 +69,15 @@
       "score": 15
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "context_length": 262144,
+      "reasoning": true,
+      "score": 15
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
       "context_length": 262144,
       "reasoning": true,
       "score": 15
