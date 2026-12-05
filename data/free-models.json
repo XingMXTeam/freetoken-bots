@@ -1,13 +1,20 @@
 {
-  "refreshed_at": "2026-12-04T01:20:44+0000",
+  "refreshed_at": "2026-12-05T08:14:39+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 468,
-  "count": 12,
+  "catalog_size": 472,
+  "count": 13,
   "fallback": "openrouter/free",
   "models": [
     {
       "id": "particle-ai/particle-1:free",
       "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "reasoning": true,
+      "score": 20
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
       "context_length": 1048576,
       "reasoning": true,
       "score": 20
