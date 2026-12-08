@@ -1,23 +1,22 @@
 {
-  "checked_at": "2026-12-07T08:46:10+0000",
+  "checked_at": "2026-12-08T11:08:14+0000",
   "method": "one chat completion per model, max_tokens=16, top 5 + router",
   "results": [
     {
       "model": "particle-ai/particle-1:free",
-      "status": "ok",
-      "secs": 7.0,
-      "answered_by": "particle-ai/particle-1:free"
+      "status": "rate-limited",
+      "secs": 8.2
     },
     {
       "model": "stealth/tinsel-alpha",
       "status": "ok",
-      "secs": 1.0,
+      "secs": 14.6,
       "answered_by": "stealth/tinsel-alpha"
     },
     {
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "ok",
-      "secs": 1.0,
+      "secs": 0.6,
       "answered_by": "nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     {
@@ -35,8 +34,8 @@
     {
       "model": "openrouter/free",
       "status": "ok",
-      "secs": 0.4,
-      "answered_by": "nvidia/nemotron-3.5-super-vl:free"
+      "secs": 3.9,
+      "answered_by": "nvidia/nemotron-3-ultra-550b-a55b:free"
     }
   ]
 }
