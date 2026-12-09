@@ -1,20 +1,20 @@
 {
-  "refreshed_at": "2026-12-08T11:08:14+0000",
+  "refreshed_at": "2026-12-09T11:51:00+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 471,
+  "catalog_size": 475,
   "count": 12,
   "fallback": "openrouter/free",
   "models": [
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
       "context_length": 1048576,
       "reasoning": true,
       "score": 20
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
       "context_length": 1048576,
       "reasoning": true,
       "score": 20
