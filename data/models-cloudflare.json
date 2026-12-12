@@ -1,8 +1,8 @@
 {
   "provider": "cloudflare",
-  "refreshed_at": "2026-12-11T15:34:55+0000",
+  "refreshed_at": "2026-12-12T14:59:19+0000",
   "source": "api",
-  "count": 52,
+  "count": 53,
   "models": [
     {
       "id": "@cf/pipecat-ai/smart-turn-v2"
@@ -87,6 +87,9 @@
     },
     {
       "id": "@cf/black-forest-labs/flux-2-klein-4b"
+    },
+    {
+      "id": "@cf/cloudflare/clef-2"
     },
     {
       "id": "@cf/baai/bge-small-en-v1.5"

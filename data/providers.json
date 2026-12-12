@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-11T15:34:55+0000",
+  "refreshed_at": "2026-12-12T14:59:19+0000",
   "providers": [
     {
       "id": "openrouter",
@@ -55,7 +55,7 @@
       "limits": "10,000 Neurons/day free - roughly 4M input tokens/day on small models; the largest renewable free token pool, but you bring your own gateway/adapter.",
       "signup": "https://dash.cloudflare.com/?to=/:account/ai",
       "roster_source": "api",
-      "model_count": 52,
+      "model_count": 53,
       "key_env": "CLOUDFLARE_API_TOKEN",
       "key_configured": true,
       "note": null
