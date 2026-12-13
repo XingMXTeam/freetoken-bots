@@ -1,17 +1,17 @@
 {
   "provider": "gemini",
-  "checked_at": "2026-12-12T14:59:20+0000",
+  "checked_at": "2026-12-13T13:44:18+0000",
   "method": "newest mainstream models first, until 2 answer (max 4 probed, all attempts recorded)",
   "results": [
     {
       "model": "gemini-3.8-flash",
       "status": "ok",
-      "secs": 36.4
+      "secs": 60.5
     },
     {
       "model": "gemini-3.7-flash",
       "status": "ok",
-      "secs": 93.2
+      "secs": 51.8
     }
   ]
 }
