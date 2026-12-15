@@ -1,6 +1,6 @@
 {
   "provider": "cloudflare",
-  "checked_at": "2026-12-14T14:43:12+0000",
+  "checked_at": "2026-12-15T19:45:29+0000",
   "method": "one tiny chat request per model, top 2 of roster",
   "results": [
     {
@@ -11,7 +11,7 @@
     {
       "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
       "status": "ok",
-      "secs": 1.3
+      "secs": 1.4
     }
   ]
 }
