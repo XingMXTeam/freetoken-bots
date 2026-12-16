@@ -1,17 +1,10 @@
 {
-  "refreshed_at": "2026-12-15T19:45:22+0000",
+  "refreshed_at": "2026-12-16T11:52:00+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 470,
-  "count": 14,
+  "catalog_size": 473,
+  "count": 13,
   "fallback": "openrouter/free",
   "models": [
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "context_length": 1048576,
-      "reasoning": true,
-      "score": 20
-    },
     {
       "id": "z-ai/glm-5.3:free",
       "name": "Z.ai: GLM 5.3 (free)",
