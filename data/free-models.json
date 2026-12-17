@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-16T11:52:00+0000",
+  "refreshed_at": "2026-12-17T06:23:16+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 473,
+  "catalog_size": 472,
   "count": 13,
   "fallback": "openrouter/free",
   "models": [
