@@ -1,12 +1,11 @@
 {
-  "checked_at": "2026-12-17T06:23:16+0000",
+  "checked_at": "2026-12-18T05:45:16+0000",
   "method": "one chat completion per model, max_tokens=16, top 5 + router",
   "results": [
     {
       "model": "z-ai/glm-5.3:free",
-      "status": "ok",
-      "secs": 2.4,
-      "answered_by": "z-ai/glm-5.3:free"
+      "status": "rate-limited",
+      "secs": 0.5
     },
     {
       "model": "~z-ai/glm-latest:free",
@@ -34,8 +33,8 @@
     {
       "model": "openrouter/free",
       "status": "ok",
-      "secs": 0.8,
-      "answered_by": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      "secs": 1.2,
+      "answered_by": "nvidia/nemotron-3-ultra-550b-a55b:free"
     }
   ]
 }
