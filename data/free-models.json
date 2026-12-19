@@ -1,10 +1,17 @@
 {
-  "refreshed_at": "2026-12-18T05:45:15+0000",
+  "refreshed_at": "2026-12-19T05:36:07+0000",
   "source": "https://openrouter.ai/api/v1/models",
-  "catalog_size": 472,
-  "count": 13,
+  "catalog_size": 477,
+  "count": 14,
   "fallback": "openrouter/free",
   "models": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "context_length": 1048576,
+      "reasoning": true,
+      "score": 20
+    },
     {
       "id": "z-ai/glm-5.3:free",
       "name": "Z.ai: GLM 5.3 (free)",

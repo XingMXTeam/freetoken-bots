@@ -1,8 +1,8 @@
 {
   "provider": "gemini",
-  "refreshed_at": "2026-12-18T05:45:19+0000",
+  "refreshed_at": "2026-12-19T05:36:12+0000",
   "source": "api",
-  "count": 52,
+  "count": 54,
   "models": [
     {
       "id": "gemini-2.5-flash-preview-tts"
@@ -114,6 +114,12 @@
     },
     {
       "id": "gemini-4-neon"
+    },
+    {
+      "id": "gemini-helium"
+    },
+    {
+      "id": "gemini-4-helium"
     },
     {
       "id": "lyria-3-clip-preview"
