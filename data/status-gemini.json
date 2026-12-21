@@ -1,27 +1,27 @@
 {
   "provider": "gemini",
-  "checked_at": "2026-12-20T05:29:40+0000",
+  "checked_at": "2026-12-21T06:02:57+0000",
   "method": "newest mainstream models first, until 2 answer (max 4 probed, all attempts recorded)",
   "results": [
     {
       "model": "gemini-3.8-flash",
       "status": "http-503",
-      "secs": 0.3
+      "secs": 6.3
     },
     {
       "model": "gemini-3.7-flash",
       "status": "http-503",
-      "secs": 0.4
+      "secs": 2.0
     },
     {
       "model": "gemini-3.6-flash",
       "status": "ok",
-      "secs": 20.5
+      "secs": 24.6
     },
     {
       "model": "gemini-3.5-flash",
       "status": "http-503",
-      "secs": 0.4
+      "secs": 0.2
     }
   ]
 }
