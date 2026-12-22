@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-21T06:02:52+0000",
+  "checked_at": "2026-12-22T06:56:00+0000",
   "method": "one chat completion per model, max_tokens=16, top 5 + router",
   "results": [
     {
       "model": "prime-intellect/intellect-4:free",
       "status": "rate-limited",
-      "secs": 0.1
+      "secs": 0.2
     },
     {
       "model": "z-ai/glm-5.3:free",
@@ -15,11 +15,11 @@
     {
       "model": "~z-ai/glm-latest:free",
       "status": "rate-limited",
-      "secs": 0.5
+      "secs": 0.4
     },
     {
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "http-400",
+      "status": "no-endpoint",
       "secs": 0.1
     },
     {
@@ -31,7 +31,7 @@
     {
       "model": "openrouter/free",
       "status": "ok",
-      "secs": 0.9,
+      "secs": 1.8,
       "answered_by": "recursive/flint-v1.1:free"
     }
   ]
