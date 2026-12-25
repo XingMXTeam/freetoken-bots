@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-24T06:33:58+0000",
+  "checked_at": "2026-12-25T06:45:10+0000",
   "method": "one chat completion per model, max_tokens=16, top 5 + router",
   "results": [
     {
       "model": "particle-ai/particle-1:free",
       "status": "ok",
-      "secs": 2.0,
+      "secs": 0.5,
       "answered_by": "particle-ai/particle-1:free"
     },
     {
@@ -16,12 +16,12 @@
     {
       "model": "z-ai/glm-5.3:free",
       "status": "rate-limited",
-      "secs": 0.4
+      "secs": 0.3
     },
     {
       "model": "~z-ai/glm-latest:free",
       "status": "rate-limited",
-      "secs": 0.7
+      "secs": 0.3
     },
     {
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -31,8 +31,8 @@
     {
       "model": "openrouter/free",
       "status": "ok",
-      "secs": 0.3,
-      "answered_by": "liquid/lfm-3-1.7b:free"
+      "secs": 1.3,
+      "answered_by": "recursive/flint-v1.1:free"
     }
   ]
 }
