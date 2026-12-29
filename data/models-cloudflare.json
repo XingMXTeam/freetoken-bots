@@ -1,8 +1,8 @@
 {
   "provider": "cloudflare",
-  "refreshed_at": "2026-12-28T07:13:29+0000",
+  "refreshed_at": "2026-12-29T07:33:09+0000",
   "source": "api",
-  "count": 54,
+  "count": 53,
   "models": [
     {
       "id": "@cf/pipecat-ai/smart-turn-v2"
@@ -129,9 +129,6 @@
     },
     {
       "id": "@cf/qwen/qwen3.8-27b"
-    },
-    {
-      "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
     },
     {
       "id": "@cf/openai/whisper-large-v3-turbo"
